@@ -1,0 +1,13 @@
+body{font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial; background:#0f172a; color:#e6eef8; margin:0;}
+.app-root{max-width:1000px; margin:18px auto; padding:18px}
+header h1{margin:0 0 6px 0}
+.subtitle{margin:0 0 16px 0; color:#cbd5e1}
+.consent-card{background:linear-gradient(180deg,#111827,#0b1220); padding:18px;border-radius:10px; text-align:center}
+.btn-primary{background:#7c3aed;border:none;padding:10px 14px;border-radius:8px;color:white;cursor:pointer}
+.btn{background:#334155;border:none;padding:8px 12px;border-radius:8px;color:white;cursor:pointer;margin-right:8px}
+.btn-danger{background:#ef4444}
+.demo-area{display:flex;gap:12px;align-items:flex-start}
+.video-wrap{background:#020617;padding:6px;border-radius:8px}
+.controls{flex:1}
+.notes{margin-top:12px;color:#94a3b8}
+.small{font-size:12px;color:#94a3b8}
